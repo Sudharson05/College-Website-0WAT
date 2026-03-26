@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Faculty - KRCT</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="logo">KRCT</div>
+    <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="faculty.html" class="active">Faculty</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="faculty" class="fade-in">
+    <h2>Our Esteemed Faculty</h2>
+    <p class="section-subtitle">Learn from industry veterans and renowned researchers.</p>
+
+    <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cse">CSE</button>
+        <button class="filter-btn" data-filter="ai">AI & ML / DS</button>
+        <button class="filter-btn" data-filter="ece">ECE</button>
+        <button class="filter-btn" data-filter="mech">MECH</button>
+    </div>
+
+    <div class="faculty-grid slide-up">
+        <div class="faculty-card" data-category="ai">
+            <div class="faculty-avatar">SJ</div>
+            <h3>Dr. S.Roshan Joshua</h3>
+            <p class="role">HOD - AI & ML</p>
+            <p class="exp">15+ Years Exp. | Specialization: Neural Networks</p>
+            <a href="mailto:roshan@krct.edu.in" class="contact-link">roshan@krct.edu.in</a>
+        </div>
+        <div class="faculty-card" data-category="cse">
+            <div class="faculty-avatar">RK</div>
+            <h3>Prof. R. Krishna</h3>
+            <p class="role">HOD - CSE</p>
+            <p class="exp">20+ Years Exp. | Specialization: Cyber Security</p>
+            <a href="mailto:krishna@krct.edu.in" class="contact-link">krishna@krct.edu.in</a>
+        </div>
+        <div class="faculty-card" data-category="ece">
+            <div class="faculty-avatar">RP</div>
+            <h3>Dr. R. Prasanna Venkatesh</h3>
+            <p class="role">HOD - ECE</p>
+            <p class="exp">18+ Years Exp. | Specialization: VLSI Design</p>
+            <a href="mailto:prasanna@krct.edu.in" class="contact-link">prasanna@krct.edu.in</a>
+        </div>
+        <div class="faculty-card" data-category="ai">
+            <div class="faculty-avatar">AR</div>
+            <h3>Dr. A. Ramesh</h3>
+            <p class="role">Professor - AI & DS</p>
+            <p class="exp">10+ Years Exp. | Specialization: Big Data</p>
+            <a href="mailto:ramesh@krct.edu.in" class="contact-link">ramesh@krct.edu.in</a>
+        </div>
+        <div class="faculty-card" data-category="mech">
+            <div class="faculty-avatar">MK</div>
+            <h3>Prof. M. Karthik</h3>
+            <p class="role">HOD - MECH</p>
+            <p class="exp">22+ Years Exp. | Specialization: Thermodynamics</p>
+            <a href="mailto:karthik@krct.edu.in" class="contact-link">karthik@krct.edu.in</a>
+        </div>
+        <div class="faculty-card" data-category="cse">
+            <div class="faculty-avatar">SP</div>
+            <h3>Dr. S. Priya</h3>
+            <p class="role">Assoc. Prof - CSE</p>
+            <p class="exp">12+ Years Exp. | Specialization: Cloud Computing</p>
+            <a href="mailto:priya@krct.edu.in" class="contact-link">priya@krct.edu.in</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 KRCT | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

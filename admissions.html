@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admissions - KRCT</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+    <div class="logo">KRCT</div>
+    <div class="menu-toggle" id="mobile-menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="departments.html">Departments</a></li>
+        <li><a href="admissions.html" class="active">Admissions</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="admissions" class="fade-in">
+    <h2>Admissions 2026</h2>
+    
+    <div class="admission-container">
+        <div class="admission-info slide-up">
+            <h3>Eligibility Criteria</h3>
+            <ul>
+                <li><strong>B.E / B.Tech:</strong> Minimum 60% aggregate in Physics, Chemistry, and Mathematics (10+2).</li>
+                <li><strong>Lateral Entry:</strong> Diploma in Engineering with 60% marks.</li>
+                <li>Valid entrance exam score (TNEA/JEE Main).</li>
+            </ul>
+
+            <h3 style="margin-top:20px;">Admission Process</h3>
+            <ol>
+                <li>Fill the online inquiry form.</li>
+                <li>Our counselors will contact you for a basic screening.</li>
+                <li>Submit your documents online.</li>
+                <li>Pay the initial admission fee to reserve a seat.</li>
+            </ol>
+        </div>
+
+        <div class="admission-form-wrapper slide-up">
+            <h3>Admission Inquiry Form</h3>
+            <form id="admissionForm" class="interactive-form">
+                <div class="input-group">
+                    <input type="text" id="fname" placeholder="Full Name" required>
+                    <span class="validation-icon"></span>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                    <span class="validation-icon"></span>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="phone" placeholder="Phone Number" required pattern="[0-9]{10}">
+                    <span class="validation-icon"></span>
+                </div>
+                <div class="input-group">
+                    <select id="department" required>
+                        <option value="">Select Department</option>
+                        <option>CSE</option>
+                        <option>AI & DS</option>
+                        <option>AI & ML</option>
+                        <option>ECE</option>
+                        <option>MECH</option>
+                    </select>
+                </div>
+                <textarea placeholder="Your Message or Queries"></textarea>
+                <button type="submit" class="btn btn-primary w-100">Submit Application</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 KRCT | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
